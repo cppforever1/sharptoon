@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SharpToon/SharpToon.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SharpToon.Tests/SharpToon.Tests.csproj" />
+  </Folder>
+</Solution>

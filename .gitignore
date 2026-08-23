@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Rider / VS / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+
+# Test + coverage
+TestResults/
+*.trx
+coverage*.json
+coverage*.xml

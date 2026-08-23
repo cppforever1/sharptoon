@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>SharpToon</AssemblyName>
+    <RootNamespace>SharpToon</RootNamespace>
+
+    <!-- Multi-OS: pure managed, no platform-specific APIs. -->
+    <Platforms>AnyCPU</Platforms>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <PackageId>SharpToon</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Nadav Hugim</Authors>
+    <Description>High performance, portable serializer/deserializer for TOON (Token-Oriented Object Notation) spec v4.1.</Description>
+    <PackageTags>toon;serialization;llm;tokens;json</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Visible="false" />
+    <InternalsVisibleTo Include="SharpToon.Tests" />
+  </ItemGroup>
+
+</Project>
